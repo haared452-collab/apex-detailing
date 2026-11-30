@@ -1,0 +1,13 @@
+{
+  "name": "apex-detailing-studio",
+  "version": "1.0.0",
+  "private": true,
+  "engines": { "node": "26.x" },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "npm run typecheck && node build.mjs"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3"
+  }
+}

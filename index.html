@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090a0c">
+  <meta name="description" content="APEX Detailing Studio. Полировка, керамическое покрытие, защитная плёнка и комплексный уход за автомобилем.">
+  <title>APEX Detailing Studio</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 42 28'%3E%3Cpath fill='%23F34B28' d='M0 28 17 0h9L9 28zm16 0L31 3l11 25H26l4-7h2l-2-5-7 12z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script src="config.js" defer></script>
+  <script src="studio.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="header" id="top">
+    <a class="brand" href="#top" aria-label="APEX Detailing Studio — наверх">
+      <svg viewBox="0 0 42 28" width="38" height="28" aria-hidden="true"><path fill="currentColor" d="M0 28 17 0h9L9 28zm16 0L31 3l11 25H26l4-7h2l-2-5-7 12z"/></svg>
+      <span><strong>APEX</strong><small>DETAILING STUDIO</small></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">Меню <i aria-hidden="true"></i></button>
+    <nav id="menu" class="menu" aria-label="Основная навигация">
+      <a href="#studio">О студии</a><a href="#services">Услуги</a><a href="#gallery">Галерея</a><a href="#contacts">Контакты</a>
+    </nav>
+    <a class="header-book" href="#booking">Записаться</a>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-stage">
+        <div class="hero-word" aria-hidden="true">APEX</div>
+        <picture class="hero-photo">
+          <source media="(max-width: 600px)" srcset="assets/hero-mobile.jpg">
+          <img src="assets/hero.jpg" alt="Графитовое спортивное купе анфас, с тонким оранжевым отражением на кузове" fetchpriority="high" width="1536" height="740">
+        </picture>
+        <div class="hero-reflection" aria-hidden="true"></div>
+        <span class="hero-bracket left" aria-hidden="true"></span><span class="hero-bracket right" aria-hidden="true"></span>
+      </div>
+      <div class="hero-content wrap">
+        <div class="hero-title"><p class="kicker">Премиальный детейлинг</p><h1 id="hero-title">Точность в деталях</h1></div>
+        <p>Полировка, керамика и защитная плёнка. Глубина цвета, чистые отражения и защита кузова.</p>
+        <a class="button" href="#booking">Записаться на детейлинг <span class="precision-icon" aria-hidden="true"><i></i></span></a>
+      </div>
+    </section>
+
+    <section class="about light section" id="studio" aria-labelledby="studio-title">
+      <div class="wrap about-grid">
+        <div><p class="kicker">О студии</p><h2 id="studio-title">Уход начинается<br>с осмотра<span class="period">.</span></h2></div>
+        <div class="about-copy">
+          <p class="lead">Подбираем уход по состоянию автомобиля, материалам и тому, как вы им пользуетесь.</p>
+          <p>Контрольный свет помогает увидеть состояние лака. Осмотр материалов салона подсказывает, где нужна деликатная очистка. Так мы определяем объём работ и согласовываем его перед началом.</p>
+          <ul class="principles"><li>Внимание к поверхности</li><li>Индивидуальный подбор услуг</li><li>Проверка при контрольном свете</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="services section" id="services" aria-labelledby="services-title">
+      <div class="wrap">
+        <div class="section-head"><div><p class="kicker">Услуги</p><h2 id="services-title">Кузов, салон,<br>каждая деталь<span class="period">.</span></h2></div><p>Откройте карточку, чтобы узнать, что входит в услугу и когда она подходит.</p></div>
+        <p class="services-note">Демонстрационные услуги</p>
+        <div class="service-grid" id="service-list"></div>
+      </div>
+    </section>
+
+    <section class="explorer section" id="car" aria-labelledby="car-title">
+      <div class="wrap">
+        <div class="section-head"><div><p class="kicker">Интерактивная схема</p><h2 id="car-title">Выберите зону<span class="period">.</span></h2></div><p>Посмотрите, какие услуги подходят для разных частей автомобиля.</p></div>
+        <div class="explorer-grid">
+          <div class="car-diagram">
+            <svg viewBox="0 0 720 300" aria-hidden="true">
+              <defs><pattern id="diagram-grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#262a31" stroke-width="1"/></pattern></defs>
+              <rect width="720" height="300" fill="url(#diagram-grid)"/>
+              <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M37 235H683M54 257H666M54 249V265M666 249V265M151 218v47m416-47v47" stroke="#535861" stroke-dasharray="2 7"/>
+                <path d="M54 206l10-36 53-22 98-13c43-2 71-67 139-71h103c60 1 96 20 140 57l49 9 25 31-9 45-47 9h-16a45 45 0 0 0-90 0H194a45 45 0 0 0-90 0H75Z" fill="#11151a" stroke="#b0b3b9" stroke-width="2"/>
+                <path d="M238 133c51-16 63-54 121-56h94c56 1 91 19 133 53l-58 4zm154-56-14 56M527 132l-11 49-44 22H209m-147-25 49-14 38-9m452-22 54 19m-463-5 318-2m-299 45h279" stroke="#777f89" stroke-width="1.4"/>
+                <path d="M255 134h175m39 27h25m31 26 38-24 43 3M101 202l-31 2m541-3 40-3" stroke="#f34b28" stroke-width="1.8"/>
+                <g stroke="#8f959e" stroke-width="1.5">
+                  <circle cx="149" cy="213" r="37"/><circle cx="149" cy="213" r="22"/><path d="m129 200 40 26m-20-35v44m20-35-40 26"/>
+                  <circle cx="554" cy="213" r="37"/><circle cx="554" cy="213" r="22"/><path d="m534 200 40 26m-20-35v44m20-35-40 26"/>
+                </g>
+              </g>
+            </svg>
+            <button class="hotspot spot-body" type="button" data-zone="body" aria-label="Кузов"></button>
+            <button class="hotspot spot-front" type="button" data-zone="front" aria-label="Передняя часть"></button>
+            <button class="hotspot spot-cabin" type="button" data-zone="cabin" aria-label="Салон"></button>
+            <button class="hotspot spot-wheel" type="button" data-zone="wheel" aria-label="Диски и детали"></button>
+          </div>
+          <div class="zone-panel">
+            <div id="zone-options" class="zone-options" aria-label="Зоны автомобиля"></div>
+            <div class="zone-result" id="zone-result" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="comparison light section" id="comparison" aria-labelledby="compare-title">
+      <div class="wrap">
+        <div class="section-head"><div><p class="kicker">До / после</p><h2 id="compare-title">Что видно в свете<span class="period">.</span></h2></div><p id="compare-caption">Демонстрационные изображения показывают, как микроцарапины на лаке рассеивают контрольный свет.</p></div>
+        <figure class="compare" id="compare-view">
+          <img id="compare-after" alt="Графитовый кузов с чистым отражением контрольного света" loading="lazy" width="1536" height="508">
+          <div class="compare-before">
+            <img id="compare-before" alt="" loading="lazy" width="1536" height="508">
+          </div>
+          <span class="compare-label compare-left" id="compare-left">Микроцарапины</span><span class="compare-label compare-right" id="compare-right">Чистое отражение</span>
+          <span class="compare-divider" aria-hidden="true"><i>‹ ›</i></span>
+          <input id="compare-range" type="range" min="0" max="100" value="50" aria-label="Разделитель сравнения" aria-describedby="compare-caption compare-help">
+        </figure>
+        <p class="figure-note" id="compare-help">Перетащите разделитель или используйте клавиши со стрелками.</p>
+      </div>
+    </section>
+
+    <section class="configurator section" id="configurator" aria-labelledby="config-title">
+      <div class="wrap">
+        <div class="section-head"><div><p class="kicker">Конфигуратор</p><h2 id="config-title">Соберите свой уход<span class="period">.</span></h2></div><p id="price-note">Демонстрационные цены. Стоимость работ согласовывается после осмотра.</p></div>
+        <div class="config-grid">
+          <div id="config-options" class="config-options" aria-label="Выбор услуг"></div>
+          <aside class="estimate" aria-label="Расчёт стоимости">
+            <p>Итоговая оценка</p><strong id="total" aria-hidden="true">0 ₽</strong><p id="selection-count" aria-live="polite">Услуги пока не выбраны</p><p class="sr-only" id="total-announcement" aria-live="polite"></p>
+            <a class="button" href="#booking">Перейти к заявке <span class="precision-icon" aria-hidden="true"><i></i></span></a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery section" id="gallery" aria-labelledby="gallery-title">
+      <div class="wrap">
+        <div class="section-head"><div><p class="kicker">Галерея</p><h2 id="gallery-title">Свет, форма,<br>поверхность<span class="period">.</span></h2></div><p id="gallery-note">Демонстрационные изображения показывают материалы и ракурсы. Это иллюстрации, сгенерированные для сайта.</p></div>
+        <div class="filters" id="gallery-filters" aria-label="Категории галереи">
+          <button type="button" data-filter="all" aria-pressed="true">Все кадры</button><button type="button" data-filter="body" aria-pressed="false">Кузов</button><button type="button" data-filter="details" aria-pressed="false">Детали</button><button type="button" data-filter="cabin" aria-pressed="false">Салон</button>
+        </div>
+        <div class="gallery-grid" id="gallery-grid"></div>
+      </div>
+    </section>
+
+    <section class="process light section" id="process" aria-labelledby="process-title">
+      <div class="wrap">
+        <div class="section-head"><div><p class="kicker">Как мы работаем</p><h2 id="process-title">От заявки до выдачи<span class="period">.</span></h2></div></div>
+        <ol class="steps">
+          <li><span>01</span><h3>Заявка</h3><p>Расскажите, какой уход нужен автомобилю.</p></li>
+          <li><span>02</span><h3>Консультация и осмотр</h3><p>Оцениваем материалы, покрытие и зоны внимания.</p></li>
+          <li><span>03</span><h3>Подбор услуг</h3><p>Согласовываем объём, стоимость и сроки.</p></li>
+          <li><span>04</span><h3>Выполнение работ</h3><p>Проводим работы по согласованному плану.</p></li>
+          <li><span>05</span><h3>Проверка и выдача</h3><p>Показываем результат и обсуждаем дальнейший уход.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="faq section" id="faq" aria-labelledby="faq-title">
+      <div class="wrap faq-grid">
+        <div><p class="kicker">FAQ</p><h2 id="faq-title">Частые<br>вопросы<span class="period">.</span></h2></div>
+        <div class="questions" id="faq-questions">
+          <div class="faq-item">
+            <h3><button type="button" aria-expanded="false" aria-controls="faq-duration">Сколько времени занимает детейлинг?<span class="plus" aria-hidden="true"></span></button></h3>
+            <div class="faq-answer" id="faq-duration" inert><div><p>Срок зависит от услуги, состояния автомобиля и объёма работ. Согласуем его после осмотра и до начала работ.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <h3><button type="button" aria-expanded="false" aria-controls="faq-selection">Как выбрать подходящую услугу?<span class="plus" aria-hidden="true"></span></button></h3>
+            <div class="faq-answer" id="faq-selection" inert><div><p>Начните с цели: очистить салон, восстановить отражение лака или защитить кузов. После осмотра предложим подходящий объём.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <h3><button type="button" aria-expanded="false" aria-controls="faq-ceramic">Сколько держится керамическое покрытие?<span class="plus" aria-hidden="true"></span></button></h3>
+            <div class="faq-answer" id="faq-ceramic" inert><div><p>Срок зависит от состава, подготовки поверхности, условий эксплуатации и ухода. Ориентир уточняем для выбранного покрытия.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <h3><button type="button" aria-expanded="false" aria-controls="faq-protection">Чем отличается полировка от защитной плёнки?<span class="plus" aria-hidden="true"></span></button></h3>
+            <div class="faq-answer" id="faq-protection" inert><div><p>Полировка корректирует видимые дефекты лака. Плёнка создаёт прозрачный физический барьер на покрытии.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <h3><button type="button" aria-expanded="false" aria-controls="faq-booking">Нужно ли заранее записываться?<span class="plus" aria-hidden="true"></span></button></h3>
+            <div class="faq-answer" id="faq-booking" inert><div><p>Да. Предварительная запись помогает выделить время на осмотр и подобрать удобную дату работ.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contacts section" id="contacts" aria-labelledby="contacts-title">
+      <div class="wrap contacts-grid">
+        <div class="contact-copy">
+          <p class="kicker">Контакты</p><h2 id="contacts-title">Обсудим ваш<br>автомобиль<span class="period">.</span></h2>
+          <dl id="contact-list" class="contact-list"></dl>
+          <a class="contact-action" href="#booking">Перейти к форме записи</a>
+        </div>
+        <form class="booking" id="booking" aria-labelledby="booking-title" aria-describedby="booking-note">
+          <h3 id="booking-title">Запись на детейлинг</h3>
+          <p id="booking-note">Демонстрационная форма. Данные остаются в этой вкладке.</p>
+          <div class="fields">
+            <label>Имя<input name="name" autocomplete="name" required maxlength="80" placeholder="Ваше имя"></label>
+            <label>Телефон<input name="phone" type="tel" autocomplete="tel" required maxlength="24" placeholder="+7 999 000-00-00"></label>
+          </div>
+          <fieldset><legend>Услуги</legend><div class="booking-options" id="booking-options"></div></fieldset>
+          <button class="button" id="booking-submit" type="submit" disabled>Проверить заявку <span class="precision-icon" aria-hidden="true"><i></i></span></button>
+          <p class="form-status" id="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="wrap"><a href="#top" class="footer-brand">APEX <span>Detailing Studio</span></a><a href="#top">Наверх</a></div></footer>
+
+  <dialog id="service-dialog" class="service-dialog" aria-labelledby="service-title">
+    <form method="dialog"><button class="close" aria-label="Закрыть">×</button></form>
+    <div class="dialog-media"><img id="service-photo" alt="" width="640" height="450"></div>
+    <div class="dialog-copy"><h2 id="service-title"></h2><p id="service-detail"></p><button id="service-book" class="button" type="button">Выбрать и записаться <span class="precision-icon" aria-hidden="true"><i></i></span></button></div>
+  </dialog>
+  <dialog id="gallery-dialog" class="gallery-dialog" aria-labelledby="gallery-caption">
+    <button class="close" id="gallery-close" type="button" aria-label="Закрыть">×</button>
+    <button class="gallery-prev" id="gallery-prev" type="button" aria-label="Предыдущий кадр">‹</button>
+    <figure><img id="gallery-large" alt=""><figcaption id="gallery-caption"></figcaption></figure>
+    <button class="gallery-next" id="gallery-next" type="button" aria-label="Следующий кадр">›</button>
+  </dialog>
+</body>
+</html>
