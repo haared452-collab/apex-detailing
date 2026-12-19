@@ -297,19 +297,21 @@ html:has(dialog[open]) { overflow: hidden; }
   .brand svg { width: 28px; } .brand strong { font-size: 23px; } .brand small { font-size: 7px; }
   .header-book { display: none; }
   .menu-toggle { display: flex; align-items: center; gap: 9px; min-height: 44px; background: transparent; border: 0; padding: 0; font-size: .9rem; }
-  .menu-toggle i { position: relative; width: 17px; height: 7px; }
+  .menu-toggle { transition: color .28s var(--ease); -webkit-tap-highlight-color: transparent; }
+  .menu-toggle[aria-expanded="true"] { color: var(--orange); }
+  .menu-toggle i { position: relative; width: 22px; height: 10px; }
   .menu-toggle i::before, .menu-toggle i::after {
     content: "";
     position: absolute;
     inset-inline: 0;
-    height: 1px;
+    height: 2px;
     background: currentColor;
-    transition: transform .3s var(--ease);
+    transition: transform .38s cubic-bezier(.4,0,.2,1);
   }
   .menu-toggle i::before { top: 0; }
   .menu-toggle i::after { bottom: 0; }
-  .menu-toggle[aria-expanded="true"] i::before { transform: translateY(3px) rotate(45deg); }
-  .menu-toggle[aria-expanded="true"] i::after { transform: translateY(-3px) rotate(-45deg); }
+  .menu-toggle[aria-expanded="true"] i::before { transform: translateY(4px) rotate(45deg); }
+  .menu-toggle[aria-expanded="true"] i::after { transform: translateY(-4px) rotate(-45deg); }
   .menu {
     display: grid;
     position: absolute;
@@ -332,7 +334,7 @@ html:has(dialog[open]) { overflow: hidden; }
     opacity: 1;
     transform: translateY(0);
     clip-path: inset(0);
-    transition: clip-path .38s var(--ease), transform .38s var(--ease), opacity .24s ease-out;
+    transition: clip-path .46s var(--ease), transform .46s var(--ease), opacity .26s ease-out;
   }
   .menu a { border-bottom: 1px solid var(--line); min-height: 44px; padding-top: 13px; }
   .hero { min-height: auto; }
