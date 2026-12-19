@@ -297,9 +297,43 @@ html:has(dialog[open]) { overflow: hidden; }
   .brand svg { width: 28px; } .brand strong { font-size: 23px; } .brand small { font-size: 7px; }
   .header-book { display: none; }
   .menu-toggle { display: flex; align-items: center; gap: 9px; min-height: 44px; background: transparent; border: 0; padding: 0; font-size: .9rem; }
-  .menu-toggle i { width: 17px; height: 7px; border-block: 1px solid currentColor; }
-  .menu { display: none; }
-  .menu.is-open { display: grid; position: absolute; top: 100%; inset-inline: 0; padding: 5px var(--gutter) 12px; gap: 0; background: var(--black); border-bottom: 1px solid var(--line); }
+  .menu-toggle i { position: relative; width: 17px; height: 7px; }
+  .menu-toggle i::before, .menu-toggle i::after {
+    content: "";
+    position: absolute;
+    inset-inline: 0;
+    height: 1px;
+    background: currentColor;
+    transition: transform .3s var(--ease);
+  }
+  .menu-toggle i::before { top: 0; }
+  .menu-toggle i::after { bottom: 0; }
+  .menu-toggle[aria-expanded="true"] i::before { transform: translateY(3px) rotate(45deg); }
+  .menu-toggle[aria-expanded="true"] i::after { transform: translateY(-3px) rotate(-45deg); }
+  .menu {
+    display: grid;
+    position: absolute;
+    top: 100%;
+    inset-inline: 0;
+    padding: 5px var(--gutter) 12px;
+    gap: 0;
+    background: var(--black);
+    border-bottom: 1px solid var(--line);
+    visibility: hidden;
+    pointer-events: none;
+    opacity: 0;
+    transform: translateY(-8px);
+    clip-path: inset(0 0 100%);
+    transition: clip-path .25s ease-in-out, transform .25s ease-in-out, opacity .25s ease-in, visibility .25s;
+  }
+  .menu.is-open {
+    visibility: visible;
+    pointer-events: auto;
+    opacity: 1;
+    transform: translateY(0);
+    clip-path: inset(0);
+    transition: clip-path .38s var(--ease), transform .38s var(--ease), opacity .24s ease-out;
+  }
   .menu a { border-bottom: 1px solid var(--line); min-height: 44px; padding-top: 13px; }
   .hero { min-height: auto; }
   .hero-stage { flex: none; height: clamp(330px, 47svh, 410px); min-height: 0; }
